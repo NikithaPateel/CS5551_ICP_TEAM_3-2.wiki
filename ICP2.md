@@ -27,15 +27,15 @@ In the above js code a function has been called from the HTML page to call the U
 
 In the above code implemented the css class which can be used in the HTML page to style any of the parameters.
 
-**Here is the webpage:**
+**Here is the webpage:** showing state code and City as inputs
 
 ![Weather_webpage](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/CA5551_ICP2_NikithaPateel/Input.PNG)
 
-**Weather of Denver City**
+**Weather of Denver City**  - Showing current weather  an weather for next 5 hours
 
 ![Weather-Denver](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/CA5551_ICP2_NikithaPateel/Weather%20of%20Denver.PNG)
 
-**Weather of Kansas**
+**Weather of Kansas** - Showing current weather  an weather for next 5 hours
 
 ![Weather-Kansas](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/CA5551_ICP2_NikithaPateel/weather%20of%20Kansas.PNG)
 
