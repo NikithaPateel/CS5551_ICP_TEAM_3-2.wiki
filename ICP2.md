@@ -1,10 +1,14 @@
 **Name:** Nikitha Pateel
+
 **Team:** 3-2
+
 **Objective:** To develop an application to view the weather details of city for 5 hours by giving city and state code as input.
+
 **Input Parameters:** State Code and City
+
 **Output:** temperature and weather for next 5 hours.
 
-HTMP-Code:
+# HTMP-Code:
 
 ![HTML.Code](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/CA5551_ICP2_NikithaPateel/weather_html.PNG)
 
