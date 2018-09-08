@@ -11,7 +11,8 @@ Output:
 * Speakout the searched word.
 
 ### HTML Code
-![](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/ICP3/HTML.PNG)
+
+![](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/ICP3/Nutri.PNG)
 
 In the above code created the text to give input i.e any food item and on button click the output from the js file i.e calories displayed in this page.
 
