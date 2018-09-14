@@ -6,7 +6,7 @@
 
 **Input Parameters:** Any text
 
-**Output:** Translated text.
+**Output:** Translated text into the language selected from dropdown.
 
 ### Overview:
 
