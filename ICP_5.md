@@ -22,7 +22,7 @@ New Google API key is given in the google maps API xml file.
 
 Initialized google map and location manager in map ready.
 
-![](![](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/mymaps/geocoder.JPG))
+(![](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/mymaps/geocoder.JPG)
 
 checked if GPS is enabled or not.
 Using location manager get current location and its latitude and longitude.
