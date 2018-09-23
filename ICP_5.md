@@ -8,7 +8,7 @@
 
 ### Google Maps API:
 
-**Code Snippet: **
+**Code Snippet:**
 Created a new google maps activity template.
 Bind permission for the internet and GPS Location are given in the manifest file.
 
