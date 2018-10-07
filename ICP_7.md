@@ -28,7 +28,7 @@ Fire base Authentication:
 
 Firebase Storage:(Images)
 
-![](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/ICP_7_Ionic/firebase_storage.JPG)
+![](https://github.com/NikithaPateel/CS5551_ICP_TEAM_3-2/blob/master/ICP_7_Ionic/firebase_storage_images.JPG)
 
 Firebase Database:
 
