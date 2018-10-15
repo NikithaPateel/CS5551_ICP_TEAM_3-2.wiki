@@ -2,7 +2,7 @@
 
 **Team:** 3-2
 
-**Objective: **The main aim of this tutorial is to Create an application using client-server model from MEAN stack framework and using any API and displaying the relevant results.
+**Objective:** The main aim of this tutorial is to Create an application using client-server model from MEAN stack framework and using any API and displaying the relevant results.
 
 **Output:** The image url is passed as input and text in the image is displayed.
 
